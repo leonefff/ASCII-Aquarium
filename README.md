@@ -1,8 +1,5 @@
-![Uploading Screenshot 2026-12-08 180619.png…]()
-
-
 # ><(((o> ASCII Mini Aquarium
-
+<img width="1548" height="1242" alt="Screenshot 2026-12-08 180619" src="https://github.com/user-attachments/assets/83da908c-3a09-443c-ba84-4676cb7595c1" />
 Bể cá ký tự ASCII thư giãn tương tác trực tiếp bằng chuột hoặc màn hình cảm ứng iPhone.
 
 ## Tính năng chính
