@@ -1,5 +1,7 @@
 # ><(((o> ASCII Mini Aquarium
 <img width="400" height="375" alt="Recording 2026-12-09 111413" src="https://github.com/user-attachments/assets/9061959a-b9da-4817-85e2-cbad4cd0bc45" />
+
+
 Bể cá ký tự ASCII thư giãn tương tác trực tiếp bằng chuột hoặc màn hình cảm ứng iPhone.
 
 ## Tính năng chính
